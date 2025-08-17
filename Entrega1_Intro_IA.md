@@ -2,7 +2,7 @@
 
 # README – Descripción del problema y Algoritmo Genético (resumen)
 
-## 1) Problema (lenguaje claro, 1 párrafo)
+## 1) Problema 
 
 En comunidades rurales y de bajos ingresos, muchas personas con capacidad de pago no acceden a crédito formal por falta de historial, verificaciones presenciales y procesos lentos. Buscamos **ajustar automáticamente** los parámetros del motor de decisiones (umbrales de KYC/biometría, reglas de geolocalización, cortes de score alternativo y topes de oferta por segmento) para **maximizar la inclusión** y el valor esperado del portafolio, cumpliendo límites de **riesgo, fraude y fairness**.
 
