@@ -1,6 +1,6 @@
 # Primer punto
 
-Descripción del problema y Algoritmo Genético (resumen)
+Descripción del problema y Algoritmo Genético
 
 ## 1) Problema 
 
