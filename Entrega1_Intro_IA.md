@@ -1,6 +1,6 @@
 # Primer punto
 
-# README – Descripción del problema y Algoritmo Genético (resumen)
+Descripción del problema y Algoritmo Genético (resumen)
 
 ## 1) Problema 
 
