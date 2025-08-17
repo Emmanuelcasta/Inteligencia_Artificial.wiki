@@ -54,36 +54,3 @@ Donde: Inclusión = % aprobadas; Profit = interés esperado − costo − pérdi
 > Carpeta sugerida: `/img/` para diagrama de flujo del GA y curva de convergencia.
 
 ![WhatsApp Image 2025-08-17 at 13 40 42_574f7d3c](https://github.com/user-attachments/assets/8e570dfe-c935-4a36-bd06-42ad6883681e)
-
-
-flowchart TD
-  A([Inicio]) --> B[Onboarding<br/>Datos mínimos + consentimientos + OTP]
-  B --> C[KYC: documento + selfie<br/>(liveness & match)]
-  C --> D{KYC ≥ umbrales?<br/>E1}
-  D -- No --> Z1[[DECLINE<br/>Razón: identidad inválida]]
-  D -- Sí --> E[Geolocalización<br/>geohash(6), device risk]
-  E --> F{¿Zona restringida?<br/>E2}
-  F -- Sí --> Z2[[DECLINE<br/>Razón: zona restringida]]
-  F -- No --> G[Datos ampliados<br/>ingresos/egresos + (Sisbén/RUNT/DIAN)*]
-  G --> H[Motor de decisión<br/>Reglas + capacidad + score_alt]
-  H --> I{¿Capacidad suficiente?<br/>C1}
-  I -- No --> Z3[[DECLINE<br/>Razón: capacidad insuficiente]]
-  I -- Sí --> J{¿Score_alt ≥ corte?<br/>R1}
-  J -- Sí --> K[[APPROVE<br/>Oferta preferente]]
-  J -- No --> L[[REFER<br/>Revisión ligera]]
-  L --> M{Resultado revisión}
-  M -- Aprueba --> K
-  M -- Rechaza --> Z4[[DECLINE]]
-
-  K --> N[Oferta detallada<br/>monto, plazo, tasa, cuota]
-  N --> O{¿Aceptar oferta?}
-  O -- No --> Z5[[Fin: usuario no acepta]]
-  O -- Sí --> P[Firma electrónica/OTP<br/>Contrato + pagaré]
-  P --> Q[Desembolso<br/>cuenta o wallet]
-  Q --> R[Notificaciones<br/>plan de pagos, recordatorios]
-  R --> S([Fin])
-
-  classDef decl fill:#ffe6e6,stroke:#ff6b6b,color:#000;
-  class Z1,Z2,Z3,Z4,Z5 decl;
-  %% Notas: E1/E2/C1/R1 referencian la tabla DMN mínima.
-
