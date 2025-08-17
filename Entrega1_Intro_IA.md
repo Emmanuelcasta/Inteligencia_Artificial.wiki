@@ -51,6 +51,6 @@ Donde: Inclusión = % aprobadas; Profit = interés esperado − costo − pérdi
 * **Elitismo:** conservar el **mejor 2–5%** por generación.
 * **Criterio de parada:** máximo **150–200 generaciones**, **o** **early stopping** tras **15–20** generaciones sin mejora, **o** cumplimiento de metas: Inclusión ≥35%, Default90 ≤8%, Fraude ≤0.5%, Disparidad ≤5 p.p.
 
-> Carpeta sugerida: `
-![WhatsApp Image 2025-08-17 at 13 40 42_574f7d3c](https://github.com/user-attachments/assets/c7273201-790a-4375-b94f-fe97898241a9)` para diagrama de flujo del GA y curva de convergencia.
+> Carpeta sugerida: `/img/` para diagrama de flujo del GA y curva de convergencia.
 
+![WhatsApp Image 2025-08-17 at 13 40 42_574f7d3c](https://github.com/user-attachments/assets/8e570dfe-c935-4a36-bd06-42ad6883681e)
